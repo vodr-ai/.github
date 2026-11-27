@@ -36,32 +36,32 @@ Every Vodr tool is standalone, local-first, and ships with explicit operational 
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://vodr.ai/warden"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/warden.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp;<strong>Vodr&nbsp;Warden</strong></a></td>
+      <td><a href="https://vodr.ai/warden"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/warden.svg" width="18" height="18" align="absmiddle" alt="" />&#8288;&nbsp;<strong>Vodr&nbsp;Warden</strong></a></td>
       <td>Standalone local offline Rust system-identity and change-verification engine (<code>SystemGraph</code>, property contracts, rename-vs-behavior diffs, verifiable evidence packets).</td>
       <td><a href="https://vodr.ai/warden">vodr.ai/warden</a><br /><sub>Inquiries:&nbsp;<a href="mailto:hello@vodr.ai">hello@vodr.ai</a></sub></td>
     </tr>
     <tr>
-      <td><a href="https://vodr.ai/vigor"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/vigor.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp;<strong>Vodr&nbsp;Vigor</strong></a></td>
+      <td><a href="https://vodr.ai/vigor"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/vigor.svg" width="18" height="18" align="absmiddle" alt="" />&#8288;&nbsp;<strong>Vodr&nbsp;Vigor</strong></a></td>
       <td>Standalone local Rust code-context compiler and MCP server (external <code>SQLite + FTS5</code> index, 22 languages, 7 explicit evidence labels).</td>
       <td><a href="https://vodr.ai/vigor">vodr.ai/vigor</a><br /><sub>Inquiries:&nbsp;<a href="mailto:hello@vodr.ai">hello@vodr.ai</a></sub></td>
     </tr>
     <tr>
-      <td><a href="https://vodr.ai/flowy"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/flowy.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp;<strong>Vodr&nbsp;Flowy</strong></a></td>
+      <td><a href="https://vodr.ai/flowy"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/flowy.svg" width="18" height="18" align="absmiddle" alt="" />&#8288;&nbsp;<strong>Vodr&nbsp;Flowy</strong></a></td>
       <td>Local Rust multi-agent CLI workspace with live terminals, structured workflow gates, and private <code>0600</code> recovery checkpoints.</td>
       <td><a href="https://vodr.ai/flowy">vodr.ai/flowy</a><br /><sub>Apache-2.0&nbsp;·&nbsp;Launch&nbsp;in&nbsp;prep</sub></td>
     </tr>
     <tr>
-      <td><a href="https://vodr.ai/ink"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/ink.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp;<strong>Vodr&nbsp;Ink</strong></a></td>
+      <td><a href="https://vodr.ai/ink"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/ink.svg" width="18" height="18" align="absmiddle" alt="" />&#8288;&nbsp;<strong>Vodr&nbsp;Ink</strong></a></td>
       <td>Free multi-format EPUB 3, DOCX, PDF, Markdown, HTML, and LaTeX converter — in-browser converter, Streamable HTTP MCP (<code>vodr.ai/ink/mcp</code>), and Chromium extension.</td>
       <td><a href="https://vodr.ai/ink">vodr.ai/ink</a><br /><sub>Web&nbsp;&amp;&nbsp;MCP&nbsp;live</sub></td>
     </tr>
     <tr>
-      <td><a href="https://vodr.ai/passport"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/passport.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp;<strong>Vodr&nbsp;Passport</strong></a></td>
+      <td><a href="https://vodr.ai/passport"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/passport.svg" width="18" height="18" align="absmiddle" alt="" />&#8288;&nbsp;<strong>Vodr&nbsp;Passport</strong></a></td>
       <td>Local static MCP release-evidence analyzer generating signed records, release diffs, and explicit coverage limits without executing target code.</td>
       <td><a href="https://vodr.ai/passport">vodr.ai/passport</a><br /><sub>In&nbsp;development&nbsp;·&nbsp;Live&nbsp;sample</sub></td>
     </tr>
     <tr>
-      <td><a href="https://vodr.ai/surfer"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/surfer.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp;<strong>Vodr&nbsp;Surfer</strong></a></td>
+      <td><a href="https://vodr.ai/surfer"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/surfer.svg" width="18" height="18" align="absmiddle" alt="" />&#8288;&nbsp;<strong>Vodr&nbsp;Surfer</strong></a></td>
       <td>Zero-dependency macOS computer use and multi-engine Chrome/Safari MCP server (<code>33</code> local tools, Hardened Runtime Swift 6 helper, sensitive-app guards).</td>
       <td><a href="https://vodr.ai/surfer">vodr.ai/surfer</a><br /><sub>MIT&nbsp;·&nbsp;Launch&nbsp;in&nbsp;prep</sub></td>
     </tr>

@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Vodr Documentation
+    url: https://vodr.ai/docs
+    about: Product overviews, setup guides, and reference documentation.
+  - name: Report a Security Vulnerability
+    url: https://vodr.ai/security
+    about: Do not open public issues for security bugs. Use GitHub Private Vulnerability Reporting or email security@vodr.ai.
+  - name: Product Inquiries (Warden & Vigor)
+    url: https://vodr.ai/download
+    about: For technical details, briefings, or availability inquiries on Vodr Warden and Vodr Vigor, email hello@vodr.ai.
+  - name: General Support
+    url: https://vodr.ai/terms#general
+    about: For support questions that do not fit a public bug report or feature request, email support@vodr.ai.

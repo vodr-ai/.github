@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="Vodr — The evidence layer for software and AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fbfc"/>
+      <stop offset="100%" stop-color="#ecf3f6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="84%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#14a89a" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#14a89a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#dae7ee" stroke-width="0.7" opacity="0.65"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="0.5" y="0.5" width="959" height="239" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="960" height="240" fill="url(#bg)"/>
+    <rect width="960" height="240" fill="url(#grid)"/>
+    <rect width="960" height="240" fill="url(#glow)"/>
+
+    <!-- Architectural evidence-graph geometry on right -->
+    <g fill="none" stroke="#82c2bb" stroke-width="1.3" opacity="0.72">
+      <path d="M 738 88 L 822 118 L 896 86"/>
+      <path d="M 738 88 L 774 166 L 856 184 L 908 138 L 896 86"/>
+      <path d="M 822 118 L 774 166"/>
+      <path d="M 822 118 L 856 184"/>
+      <path d="M 822 118 L 908 138"/>
+      <circle cx="822" cy="118" r="28" stroke-dasharray="3 4" opacity="0.55"/>
+    </g>
+    <g fill="#11998e" opacity="0.88">
+      <circle cx="738" cy="88" r="3.5"/>
+      <circle cx="822" cy="118" r="4.8"/>
+      <circle cx="896" cy="86" r="3.5"/>
+      <circle cx="774" cy="166" r="3.5"/>
+      <circle cx="856" cy="184" r="4"/>
+      <circle cx="908" cy="138" r="3.2"/>
+    </g>
+
+    <!-- Top eyebrow & verification pill -->
+    <circle cx="48" cy="42" r="4" fill="#11998e"/>
+    <text x="62" y="46.5" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2.2" fill="#4a6170">SOFTWARE  /  AI  /  EVIDENCE</text>
+
+    <rect x="716" y="27" width="200" height="27" rx="13.5" fill="#e2f5f2" stroke="#95d3cc" stroke-width="1"/>
+    <text x="816" y="44.5" text-anchor="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#0a6b63">VERIFIED FROM SOURCE</text>
+
+    <!-- Official VODR vector wordmark -->
+    <g transform="translate(46, 70) scale(0.54)" fill="#080c10">
+      <path d="M 141.090 2.050 C 128.891 5.245, 119.061 12.122, 112.574 22 C 107.764 29.324, 107.323 30.311, 105.427 38 C 102.693 49.090, 104.323 62.784, 109.622 73.241 C 113.038 79.982, 123.102 90.005, 129.929 93.464 C 138.153 97.631, 143.631 99.040, 154 99.652 C 160.941 100.062, 165.358 99.775, 170.397 98.587 C 197.191 92.270, 213.553 67.990, 209.041 41.242 C 206.594 26.736, 197.280 13.204, 185.284 6.728 C 173.195 0.203, 155.357 -1.686, 141.090 2.050 M 0 2.502 C 0 3.124, 9.494 25.828, 22.998 57.500 C 28.626 70.700, 34.804 85.226, 36.728 89.779 L 40.224 98.058 52.645 97.779 L 65.065 97.500 74.419 75.500 C 95.372 26.222, 103.808 6.181, 104.454 4.145 C 105.124 2.034, 104.947 2, 93.257 2 L 81.379 2 67.029 36.570 L 52.678 71.140 51.272 67.820 C 50.498 65.994, 46.700 56.850, 42.831 47.500 C 38.962 38.150, 34.539 27.575, 33.002 24 C 31.465 20.425, 28.768 14.013, 27.010 9.750 L 23.813 2 11.907 2 C 5.358 2, 0 2.226, 0 2.502 M 222 11.399 L 222 21 243.951 21 C 266.391 21, 273.708 21.819, 280 25.036 C 284.264 27.215, 289.164 32.291, 291.549 37 C 292.533 38.942, 293.528 43.670, 293.784 47.621 C 294.650 60.966, 289.301 70.348, 277.910 75.460 C 272.156 78.042, 270.681 78.259, 258.097 78.375 L 244.500 78.500 244.342 75.500 C 244.255 73.850, 244.142 66.088, 244.092 58.250 L 244 44 233 44 L 222 44 222 71.093 L 222 98.187 249.750 97.793 C 275.517 97.426, 277.962 97.235, 283.962 95.117 C 287.516 93.862, 292.290 91.742, 294.572 90.405 C 300.681 86.825, 309.740 76.837, 312.463 70.679 C 315.172 64.555, 317 55.808, 317 48.976 C 317 42.423, 313.613 29.948, 310.444 24.826 C 304.710 15.560, 296.246 8.802, 285.419 4.845 C 279.996 2.863, 277.092 2.645, 250.750 2.240 L 222 1.797 222 11.399 M 329 11.414 L 329 21 356.099 21 C 378.705 21, 383.749 21.261, 386.522 22.577 C 389.947 24.203, 393 29.091, 393 32.951 C 393 36.943, 389.989 41.102, 385.684 43.057 C 381.919 44.766, 378.873 44.958, 355.250 44.978 L 329 45 329 71.500 L 329 98 340 98 L 351 98 351 81 L 351 64 361.767 64 L 372.535 64 382.181 80.750 L 391.828 97.500 404.414 97.780 C 411.336 97.934, 417 97.865, 417 97.627 C 417 97.389, 412.509 89.560, 407.019 80.229 C 401.530 70.899, 396.800 62.643, 396.508 61.882 C 396.183 61.036, 397.050 60.022, 398.739 59.272 C 403.587 57.120, 408.481 52.367, 411.524 46.856 C 414.192 42.023, 414.478 40.622, 414.456 32.500 C 414.434 24.718, 414.069 22.805, 411.755 18.362 C 408.543 12.192, 402.447 6.736, 396.133 4.378 C 392.206 2.911, 386.736 2.585, 360.250 2.238 L 329 1.829 329 11.414 M 145.969 21.479 C 140.390 23.269, 133.778 28.794, 130.585 34.334 C 127.160 40.275, 125.730 48.304, 126.951 54.739 C 128.938 65.219, 134.068 71.929, 143.693 76.638 C 148.479 78.980, 150.641 79.416, 157.436 79.411 C 164.205 79.406, 166.324 78.978, 170.628 76.747 C 177.265 73.308, 181.730 68.775, 184.642 62.521 C 186.435 58.672, 186.983 55.750, 186.989 50 C 186.997 43.787, 186.505 41.470, 184.125 36.500 C 181.081 30.145, 177.978 26.802, 171.556 22.958 C 168.387 21.061, 165.933 20.541, 159.056 20.311 C 153.567 20.127, 148.876 20.546, 145.969 21.479" fill-rule="evenodd"/>
+    </g>
+
+    <!-- Tagline -->
+    <text x="48" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#101b24">The evidence layer for software and AI.</text>
+    <text x="48" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#4f6676">Local-first tools built by those who refused ordinary — backed with evidence, not questionnaires.</text>
+
+    <!-- Bottom rule & footer -->
+    <line x1="46" y1="204" x2="914" y2="204" stroke="#c5d9e3" stroke-width="1" opacity="0.75"/>
+    <text x="48" y="223" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.3" fill="#4f6676">LOCAL-FIRST  ·  DIRECT DISTRIBUTION  ·  EXPLICIT BOUNDARIES</text>
+    <text x="914" y="223" text-anchor="end" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#0b7a70">VODR.AI</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="959" height="239" rx="12" fill="none" stroke="#cadbe4" stroke-width="1"/>
+</svg>

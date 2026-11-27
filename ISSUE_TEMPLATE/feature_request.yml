@@ -1,0 +1,19 @@
+name: Feature Request
+description: Propose a focused improvement or capability.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: Describe the user-visible limitation or missing behavior in current workflows.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the expected behavior, scope limits, and any compatibility impact.
+    validations:
+      required: true

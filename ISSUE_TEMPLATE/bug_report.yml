@@ -1,0 +1,38 @@
+name: Bug Report
+description: Report a reproducible defect in a Vodr product.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include secrets, API keys, credentials, private code, or sensitive local paths.
+        For security vulnerabilities, use GitHub Private Vulnerability Reporting or email `security@vodr.ai`.
+  - type: input
+    id: version
+    attributes:
+      label: Product version / tag
+      placeholder: e.g. v1.2.0
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS and architecture
+      placeholder: e.g. macOS 26 (arm64) / Ubuntu 24.04 (x86_64)
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Minimal synthetic commands or steps to trigger the defect.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual behavior
+      description: State expected behavior and paste redacted error output.
+    validations:
+      required: true

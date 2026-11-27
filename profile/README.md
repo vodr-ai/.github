@@ -29,9 +29,9 @@ Every Vodr tool is standalone, local-first, and ships with explicit operational 
 <table>
   <thead>
     <tr>
-      <th align="left">Product</th>
+      <th align="left" width="185">Product</th>
       <th align="left">What It Does</th>
-      <th align="left">Availability</th>
+      <th align="left" width="195">Availability</th>
     </tr>
   </thead>
   <tbody>

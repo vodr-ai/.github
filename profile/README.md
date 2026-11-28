@@ -61,12 +61,6 @@ Every Vodr tool is standalone, local-first, and ships with explicit operational 
       <td><a href="https://vodr.ai/ink">vodr.ai/ink</a><br /><sub>Web&nbsp;&amp;&nbsp;MCP&nbsp;live</sub></td>
     </tr>
     <tr>
-      <td align="center"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/passport.svg" width="20" height="20" alt="Vodr Passport" /></td>
-      <td><a href="https://vodr.ai/passport"><strong>Vodr&nbsp;Passport</strong></a></td>
-      <td>Local static MCP release-evidence analyzer generating signed records, release diffs, and explicit coverage limits without executing target code.</td>
-      <td><a href="https://vodr.ai/passport">vodr.ai/passport</a><br /><sub>In&nbsp;development&nbsp;·&nbsp;Live&nbsp;sample</sub></td>
-    </tr>
-    <tr>
       <td align="center"><img src="https://raw.githubusercontent.com/vodr-ai/.github/main/profile/assets/icons/surfer.svg" width="20" height="20" alt="Vodr Surfer" /></td>
       <td><a href="https://vodr.ai/surfer"><strong>Vodr&nbsp;Surfer</strong></a></td>
       <td>Zero-dependency macOS computer use and multi-engine Chrome/Safari MCP server (<code>33</code> local tools, Hardened Runtime Swift 6 helper, sensitive-app guards).</td>
